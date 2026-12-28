@@ -391,7 +391,7 @@
     if (pageno < 0) return;
     DOCXPos pos;
     pos.pdfx = 0;
-    pos.pdfy = [m_doc pageHeight:pageno];
+    pos.pdfy = 0;//DOCX page coordinates are top-down (see DOCXVPage.GetVY): 0 is the top of page.
     pos.pageno = pageno;
     [self vSetPos:m_page_gap / 2 :m_page_gap / 2 :&pos];
 }

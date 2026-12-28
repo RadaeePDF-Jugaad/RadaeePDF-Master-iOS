@@ -10,6 +10,7 @@
 #import "PDFHttpStream.h"
 #import "PDFReaderCtrl.h"
 #import "DOCXReaderCtrl.h"
+#import "EPUBReaderCtrl.h"
 #import "RDPDFReflowViewController.h"
 #import "RDPageViewController.h"
 #import "RDVGlobal.h"

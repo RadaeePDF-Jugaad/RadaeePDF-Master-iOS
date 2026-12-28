@@ -2686,6 +2686,17 @@ typedef struct _PDF_TEXT_RET_
  */
 -(bool)setPageRotate: (int)pageno : (int)degree;
 /**
+ * @brief change page rect.
+ * a premium license is required for this method.
+ * @param pageno 0 based page NO.
+ * @param dl delta to left, page_left += dl;
+ * @param dt delta to top, page_top += dt;
+ * @param dr delta to right, page_right += dr;
+ * @param db delta to bottom, page_bottom += db;
+ * @return true or false.
+ */
+-(bool)changePageRect:(int)pageno :(float)dl :(float)dt :(float)dr :(float)db;
+/**
  * @brief run javascript, NOTICE:considering some complex js, this method is not thread-safe.
  * this method require premium license, it always return false if using other license type.
  * @param js javascript string, can't be null.

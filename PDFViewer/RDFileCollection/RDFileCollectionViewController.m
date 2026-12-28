@@ -16,6 +16,11 @@
 
 static NSString * const reuseIdentifier = @"Cell";
 
+static BOOL rd_is_epub(NSString *path)
+{
+    return [[path pathExtension] caseInsensitiveCompare:@"epub"] == NSOrderedSame;
+}
+
 - (void)viewDidLoad {
     [super viewDidLoad];
     
@@ -81,6 +86,9 @@ static NSString * const reuseIdentifier = @"Cell";
     if (!cell.imgPreview.image && [item.help hasSuffix:@".pdf"]) {
         cell.imgPreview.image = [UIImage imageNamed:@"encrypt"];
     }
+    if (!cell.imgPreview.image && rd_is_epub(item.path)) {
+        cell.imgPreview.image = [UIImage imageNamed:@"epub_file"];
+    }
     [cell setShadow];
     return cell;
 }
@@ -88,7 +96,9 @@ static NSString * const reuseIdentifier = @"Cell";
 - (void)collectionView:(UICollectionView *)collectionView didSelectItemAtIndexPath:(NSIndexPath *)indexPath
 {
     RDFileItem *item = [m_files objectAtIndex:indexPath.row];
-    if (GLOBAL.g_view_mode == 2)
+    if (rd_is_epub(item.path))//EPUB documents always use EPUB reader, whatever the view mode is.
+        [self epub_open_path:item :nil];
+    else if (GLOBAL.g_view_mode == 2)
         [self pdf_open_path_page:item :nil];
     else if(GLOBAL.g_view_mode == 5)
         [self pdf_open_path_reflow:item :nil];
@@ -159,7 +169,7 @@ static NSString * const reuseIdentifier = @"Cell";
                 RDFileItem *item = [[RDFileItem alloc] init:dis :dst :level];
                 [m_files addObject:item];
             }
-            else if( [dst hasSuffix:@".docx"] )
+            else if( [dst hasSuffix:@".docx"] || rd_is_epub(dst) )
             {
                 NSString *dis = [subdir stringByAppendingFormat:@"%@",fName];//display name
                 RDFileItem *item = [[RDFileItem alloc] init:dis :dst :level];
@@ -174,7 +184,8 @@ static NSString * const reuseIdentifier = @"Cell";
     NSString *hf = [[NSBundle mainBundle] pathForResource:@"PDFRes" ofType:nil];
     for (NSString *fpath in [[NSFileManager defaultManager] contentsOfDirectoryAtPath:hf error:nil]) {
         if([fpath.pathExtension isEqualToString:@"pdf"] || [fpath.pathExtension isEqualToString:@"PDF"] ||
-           [fpath.pathExtension isEqualToString:@"docx"] || [fpath.pathExtension isEqualToString:@"DOCX"])
+           [fpath.pathExtension isEqualToString:@"docx"] || [fpath.pathExtension isEqualToString:@"DOCX"] ||
+           rd_is_epub(fpath))
         {
             NSString *documentPath = [hf stringByAppendingPathComponent:fpath];
             NSString *destPath = [dpath stringByAppendingPathComponent:fpath];
@@ -193,6 +204,8 @@ static NSString * const reuseIdentifier = @"Cell";
     RDFileItem *item = [m_files objectAtIndex:indexPath.row];
     NSString *path = item.path;
     CGImageRef img_ref = nil;
+    //opening an EPUB requires to paginate the whole book, too slow for a thumbnail: use an icon.
+    if (rd_is_epub(path)) return [UIImage imageNamed:@"epub_file"];
 
     const char *cpath = [path UTF8String];
     [item.locker lock];
@@ -290,6 +303,9 @@ static NSString * const reuseIdentifier = @"Cell";
                 [self pdf_open_path:item :pwd];
             }];
         }
+        else if([self epub_try_open:item :pswd])
+        {
+        }
         else
         {
             NSString *str1 = NSLocalizedString(@"Alert", @"Localizable");
@@ -301,6 +317,33 @@ static NSString * const reuseIdentifier = @"Cell";
             [self presentViewController:alert animated:YES completion:nil];
         }
     }
+}
+
+- (BOOL)epub_try_open:(RDFileItem *)item :(NSString *)pswd
+{
+    EPUBDoc *epub = [[EPUBDoc alloc] init];
+    [item.locker lock];
+    int result = [epub open:item.path :pswd];
+    [item.locker unlock];
+    if(result != 0) return NO;
+    EPUBReaderCtrl *epubCtrl = [[UIStoryboard storyboardWithName:@"EPUBReaderCtrl" bundle:nil] instantiateViewControllerWithIdentifier:@"rdepubreader"];
+    [epubCtrl setDoc:epub :item.path];
+    epubCtrl.hidesBottomBarWhenPushed = YES;
+    GLOBAL.g_pdf_name = [NSMutableString stringWithString:[item.path lastPathComponent]];
+    [self.navigationController pushViewController:epubCtrl animated:YES];
+    return YES;
+}
+
+- (void)epub_open_path:(RDFileItem *)item :(NSString *)pswd
+{
+    if([self epub_try_open:item :pswd]) return;
+    NSString *str1 = NSLocalizedString(@"Alert", @"Localizable");
+    NSString *str2 = NSLocalizedString(@"Error Document,Can't open", @"Localizable");
+    NSString *str3 = NSLocalizedString(@"OK", @"Localizable");
+    UIAlertController* alert = [UIAlertController alertControllerWithTitle:str1 message:str2 preferredStyle:UIAlertControllerStyleAlert];
+    UIAlertAction *okAction = [UIAlertAction actionWithTitle:str3 style:UIAlertActionStyleDefault handler:nil];
+    [alert addAction:okAction];
+    [self presentViewController:alert animated:YES completion:nil];
 }
 
 - (void)pdf_open_path_page:(RDFileItem *)item :(NSString *)pswd

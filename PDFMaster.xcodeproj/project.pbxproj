@@ -62,16 +62,27 @@
 		559AC59E248FA1070099E05E /* RadaeePDFPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = 559AC59C248FA1070099E05E /* RadaeePDFPlugin.m */; };
 		559AC5A1248FA1380099E05E /* RDFormManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 559AC59F248FA1380099E05E /* RDFormManager.m */; };
 		55B3AA3A24FD0AC300EA0048 /* DOCXObjc.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA3924FD0AC300EA0048 /* DOCXObjc.m */; };
+		E9B0AA3A24FD0AC300EA0048 /* EPUBObjc.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA3924FD0AC300EA0048 /* EPUBObjc.m */; };
 		55B3AA5E24FD34BA00EA0048 /* DOCXCache.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5224FD34B900EA0048 /* DOCXCache.m */; };
+		E9B0AA5E24FD34BA00EA0048 /* EPUBCache.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5224FD34B900EA0048 /* EPUBCache.m */; };
 		55B3AA5F24FD34BA00EA0048 /* DOCXLayoutView.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5324FD34B900EA0048 /* DOCXLayoutView.m */; };
+		E9B0AA5F24FD34BA00EA0048 /* EPUBLayoutView.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5324FD34B900EA0048 /* EPUBLayoutView.m */; };
 		55B3AA6024FD34BA00EA0048 /* DOCXThread.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5424FD34B900EA0048 /* DOCXThread.m */; };
+		E9B0AA6024FD34BA00EA0048 /* EPUBThread.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5424FD34B900EA0048 /* EPUBThread.m */; };
 		55B3AA6124FD34BA00EA0048 /* DOCXVFinder.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5624FD34B900EA0048 /* DOCXVFinder.m */; };
+		E9B0AA6124FD34BA00EA0048 /* EPUBVFinder.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5624FD34B900EA0048 /* EPUBVFinder.m */; };
 		55B3AA6224FD34BA00EA0048 /* DOCXSel.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5724FD34B900EA0048 /* DOCXSel.m */; };
+		E9B0AA6224FD34BA00EA0048 /* EPUBSel.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5724FD34B900EA0048 /* EPUBSel.m */; };
 		55B3AA6324FD34BA00EA0048 /* DOCXLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5A24FD34B900EA0048 /* DOCXLayout.m */; };
+		E9B0AA6324FD34BA00EA0048 /* EPUBLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5A24FD34B900EA0048 /* EPUBLayout.m */; };
 		55B3AA6424FD34BA00EA0048 /* DOCXVPage.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA5D24FD34B900EA0048 /* DOCXVPage.m */; };
+		E9B0AA6424FD34BA00EA0048 /* EPUBVPage.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA5D24FD34B900EA0048 /* EPUBVPage.m */; };
 		55B3AA6624FD34E500EA0048 /* DOCXReaderCtrl.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 55B3AA6524FD34E500EA0048 /* DOCXReaderCtrl.storyboard */; };
+		E9B0AA6624FD34E500EA0048 /* EPUBReaderCtrl.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E9B0AA6524FD34E500EA0048 /* EPUBReaderCtrl.storyboard */; };
 		55B3AA6924FD351500EA0048 /* DOCXReaderCtrl.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA6824FD351500EA0048 /* DOCXReaderCtrl.m */; };
+		E9B0AA6924FD351500EA0048 /* EPUBReaderCtrl.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA6824FD351500EA0048 /* EPUBReaderCtrl.m */; };
 		55B3AA6C24FD3D8E00EA0048 /* RDDOCXView.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA6B24FD3D8E00EA0048 /* RDDOCXView.m */; };
+		E9B0AA6C24FD3D8E00EA0048 /* RDEPUBView.m in Sources */ = {isa = PBXBuildFile; fileRef = E9B0AA6B24FD3D8E00EA0048 /* RDEPUBView.m */; };
 		55B3AA7024FD4BAB00EA0048 /* RDToolbar.m in Sources */ = {isa = PBXBuildFile; fileRef = 55B3AA6F24FD4BAB00EA0048 /* RDToolbar.m */; };
 		55EE9E3E24E57FDF00CC99E3 /* UIPageCellView.xib in Resources */ = {isa = PBXBuildFile; fileRef = 55EE9E3A24E57FDF00CC99E3 /* UIPageCellView.xib */; };
 		55EE9E3F24E57FDF00CC99E3 /* PDFPagesCtrl.m in Sources */ = {isa = PBXBuildFile; fileRef = 55EE9E3C24E57FDF00CC99E3 /* PDFPagesCtrl.m */; };
@@ -327,30 +338,52 @@
 		559AC59F248FA1380099E05E /* RDFormManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = RDFormManager.m; path = RDPlugin/RDFormManager.m; sourceTree = "<group>"; };
 		559AC5A0248FA1380099E05E /* RDFormManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDFormManager.h; path = RDPlugin/RDFormManager.h; sourceTree = "<group>"; };
 		55B3AA3824FD0AAC00EA0048 /* DOCXObjc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DOCXObjc.h; path = PDFLib/DOCXObjc.h; sourceTree = "<group>"; };
+		E9B0AA3824FD0AAC00EA0048 /* EPUBObjc.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = EPUBObjc.h; path = PDFLib/EPUBObjc.h; sourceTree = "<group>"; };
 		55B3AA3924FD0AC300EA0048 /* DOCXObjc.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DOCXObjc.m; path = PDFLib/DOCXObjc.m; sourceTree = "<group>"; };
+		E9B0AA3924FD0AC300EA0048 /* EPUBObjc.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = EPUBObjc.m; path = PDFLib/EPUBObjc.m; sourceTree = "<group>"; };
 		55B3AA5024FD34B800EA0048 /* DOCXThread.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXThread.h; path = DOCXLayout/DOCXThread.h; sourceTree = "<group>"; };
+		E9B0AA5024FD34B800EA0048 /* EPUBThread.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBThread.h; path = EPUBLayout/EPUBThread.h; sourceTree = "<group>"; };
 		55B3AA5124FD34B900EA0048 /* DOCXSel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXSel.h; path = DOCXLayout/DOCXSel.h; sourceTree = "<group>"; };
+		E9B0AA5124FD34B900EA0048 /* EPUBSel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBSel.h; path = EPUBLayout/EPUBSel.h; sourceTree = "<group>"; };
 		55B3AA5224FD34B900EA0048 /* DOCXCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXCache.m; path = DOCXLayout/DOCXCache.m; sourceTree = "<group>"; };
+		E9B0AA5224FD34B900EA0048 /* EPUBCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBCache.m; path = EPUBLayout/EPUBCache.m; sourceTree = "<group>"; };
 		55B3AA5324FD34B900EA0048 /* DOCXLayoutView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXLayoutView.m; path = DOCXLayout/DOCXLayoutView.m; sourceTree = "<group>"; };
+		E9B0AA5324FD34B900EA0048 /* EPUBLayoutView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBLayoutView.m; path = EPUBLayout/EPUBLayoutView.m; sourceTree = "<group>"; };
 		55B3AA5424FD34B900EA0048 /* DOCXThread.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXThread.m; path = DOCXLayout/DOCXThread.m; sourceTree = "<group>"; };
+		E9B0AA5424FD34B900EA0048 /* EPUBThread.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBThread.m; path = EPUBLayout/EPUBThread.m; sourceTree = "<group>"; };
 		55B3AA5524FD34B900EA0048 /* DOCXCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXCache.h; path = DOCXLayout/DOCXCache.h; sourceTree = "<group>"; };
+		E9B0AA5524FD34B900EA0048 /* EPUBCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBCache.h; path = EPUBLayout/EPUBCache.h; sourceTree = "<group>"; };
 		55B3AA5624FD34B900EA0048 /* DOCXVFinder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXVFinder.m; path = DOCXLayout/DOCXVFinder.m; sourceTree = "<group>"; };
+		E9B0AA5624FD34B900EA0048 /* EPUBVFinder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBVFinder.m; path = EPUBLayout/EPUBVFinder.m; sourceTree = "<group>"; };
 		55B3AA5724FD34B900EA0048 /* DOCXSel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXSel.m; path = DOCXLayout/DOCXSel.m; sourceTree = "<group>"; };
+		E9B0AA5724FD34B900EA0048 /* EPUBSel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBSel.m; path = EPUBLayout/EPUBSel.m; sourceTree = "<group>"; };
 		55B3AA5824FD34B900EA0048 /* DOCXLayout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXLayout.h; path = DOCXLayout/DOCXLayout.h; sourceTree = "<group>"; };
+		E9B0AA5824FD34B900EA0048 /* EPUBLayout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBLayout.h; path = EPUBLayout/EPUBLayout.h; sourceTree = "<group>"; };
 		55B3AA5924FD34B900EA0048 /* DOCXVPage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXVPage.h; path = DOCXLayout/DOCXVPage.h; sourceTree = "<group>"; };
+		E9B0AA5924FD34B900EA0048 /* EPUBVPage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBVPage.h; path = EPUBLayout/EPUBVPage.h; sourceTree = "<group>"; };
 		55B3AA5A24FD34B900EA0048 /* DOCXLayout.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXLayout.m; path = DOCXLayout/DOCXLayout.m; sourceTree = "<group>"; };
+		E9B0AA5A24FD34B900EA0048 /* EPUBLayout.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBLayout.m; path = EPUBLayout/EPUBLayout.m; sourceTree = "<group>"; };
 		55B3AA5B24FD34B900EA0048 /* DOCXLayoutView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXLayoutView.h; path = DOCXLayout/DOCXLayoutView.h; sourceTree = "<group>"; };
+		E9B0AA5B24FD34B900EA0048 /* EPUBLayoutView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBLayoutView.h; path = EPUBLayout/EPUBLayoutView.h; sourceTree = "<group>"; };
 		55B3AA5C24FD34B900EA0048 /* DOCXVFinder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DOCXVFinder.h; path = DOCXLayout/DOCXVFinder.h; sourceTree = "<group>"; };
+		E9B0AA5C24FD34B900EA0048 /* EPUBVFinder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = EPUBVFinder.h; path = EPUBLayout/EPUBVFinder.h; sourceTree = "<group>"; };
 		55B3AA5D24FD34B900EA0048 /* DOCXVPage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DOCXVPage.m; path = DOCXLayout/DOCXVPage.m; sourceTree = "<group>"; };
+		E9B0AA5D24FD34B900EA0048 /* EPUBVPage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = EPUBVPage.m; path = EPUBLayout/EPUBVPage.m; sourceTree = "<group>"; };
 		55B3AA6524FD34E500EA0048 /* DOCXReaderCtrl.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = DOCXReaderCtrl.storyboard; path = DOCXReader/DOCXReaderCtrl.storyboard; sourceTree = "<group>"; };
+		E9B0AA6524FD34E500EA0048 /* EPUBReaderCtrl.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = EPUBReaderCtrl.storyboard; path = EPUBReader/EPUBReaderCtrl.storyboard; sourceTree = "<group>"; };
 		55B3AA6724FD350100EA0048 /* DOCXReaderCtrl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DOCXReaderCtrl.h; path = DOCXReader/DOCXReaderCtrl.h; sourceTree = "<group>"; };
+		E9B0AA6724FD350100EA0048 /* EPUBReaderCtrl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = EPUBReaderCtrl.h; path = EPUBReader/EPUBReaderCtrl.h; sourceTree = "<group>"; };
 		55B3AA6824FD351500EA0048 /* DOCXReaderCtrl.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DOCXReaderCtrl.m; path = DOCXReader/DOCXReaderCtrl.m; sourceTree = "<group>"; };
+		E9B0AA6824FD351500EA0048 /* EPUBReaderCtrl.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = EPUBReaderCtrl.m; path = EPUBReader/EPUBReaderCtrl.m; sourceTree = "<group>"; };
 		55B3AA6B24FD3D8E00EA0048 /* RDDOCXView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = RDDOCXView.m; path = DOCXReader/RDDOCXView.m; sourceTree = "<group>"; };
+		E9B0AA6B24FD3D8E00EA0048 /* RDEPUBView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = RDEPUBView.m; path = EPUBReader/RDEPUBView.m; sourceTree = "<group>"; };
 		55B3AA6D24FD3DB400EA0048 /* RDDOCXView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDDOCXView.h; path = DOCXReader/RDDOCXView.h; sourceTree = "<group>"; };
+		E9B0AA6D24FD3DB400EA0048 /* RDEPUBView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDEPUBView.h; path = EPUBReader/RDEPUBView.h; sourceTree = "<group>"; };
 		55B3AA6E24FD4BAB00EA0048 /* RDToolbar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDToolbar.h; path = PDFReader/RDToolbar.h; sourceTree = "<group>"; };
 		55B3AA6F24FD4BAB00EA0048 /* RDToolbar.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = RDToolbar.m; path = PDFReader/RDToolbar.m; sourceTree = "<group>"; };
 		55CC3D7C24FB9AF700B9FF4E /* RDComm.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDComm.h; path = PDFLib/RDComm.h; sourceTree = "<group>"; };
 		55CC3D7E24FB9AF700B9FF4E /* RDDOCX.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDDOCX.h; path = PDFLib/RDDOCX.h; sourceTree = "<group>"; };
+		E9B03D7E24FB9AF700B9FF4E /* RDEPUB.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDEPUB.h; path = PDFLib/RDEPUB.h; sourceTree = "<group>"; };
 		55CC3D7F24FB9AF700B9FF4E /* RDPDF.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = RDPDF.h; path = PDFLib/RDPDF.h; sourceTree = "<group>"; };
 		55EE9E3A24E57FDF00CC99E3 /* UIPageCellView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = UIPageCellView.xib; path = PDFPages/UIPageCellView.xib; sourceTree = "<group>"; };
 		55EE9E3B24E57FDF00CC99E3 /* PDFPagesCtrl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = PDFPagesCtrl.h; path = PDFPages/PDFPagesCtrl.h; sourceTree = "<group>"; };
@@ -477,13 +510,16 @@
 				553506FA24FDE5E400334EC8 /* RDDLib.xcframework */,
 				55CC3D7C24FB9AF700B9FF4E /* RDComm.h */,
 				55CC3D7E24FB9AF700B9FF4E /* RDDOCX.h */,
+				E9B03D7E24FB9AF700B9FF4E /* RDEPUB.h */,
 				55CC3D7F24FB9AF700B9FF4E /* RDPDF.h */,
 				551F8F3A248F35D8006CD51E /* PDFObjc.h */,
 				551F8F3D248F35D8006CD51E /* PDFObjc.m */,
 				551F8F38248F35BA006CD51E /* PDFHttpStream.h */,
 				551F8F37248F35BA006CD51E /* PDFHttpStream.m */,
 				55B3AA3824FD0AAC00EA0048 /* DOCXObjc.h */,
+				E9B0AA3824FD0AAC00EA0048 /* EPUBObjc.h */,
 				55B3AA3924FD0AC300EA0048 /* DOCXObjc.m */,
+				E9B0AA3924FD0AC300EA0048 /* EPUBObjc.m */,
 			);
 			name = PDFLib;
 			sourceTree = "<group>";
@@ -668,6 +704,27 @@
 			name = DOCXLayout;
 			sourceTree = "<group>";
 		};
+		E9B0AA3424FD0A3300EA0048 /* EPUBLayout */ = {
+			isa = PBXGroup;
+			children = (
+				E9B0AA5524FD34B900EA0048 /* EPUBCache.h */,
+				E9B0AA5224FD34B900EA0048 /* EPUBCache.m */,
+				E9B0AA5824FD34B900EA0048 /* EPUBLayout.h */,
+				E9B0AA5A24FD34B900EA0048 /* EPUBLayout.m */,
+				E9B0AA5B24FD34B900EA0048 /* EPUBLayoutView.h */,
+				E9B0AA5324FD34B900EA0048 /* EPUBLayoutView.m */,
+				E9B0AA5124FD34B900EA0048 /* EPUBSel.h */,
+				E9B0AA5724FD34B900EA0048 /* EPUBSel.m */,
+				E9B0AA5024FD34B800EA0048 /* EPUBThread.h */,
+				E9B0AA5424FD34B900EA0048 /* EPUBThread.m */,
+				E9B0AA5C24FD34B900EA0048 /* EPUBVFinder.h */,
+				E9B0AA5624FD34B900EA0048 /* EPUBVFinder.m */,
+				E9B0AA5924FD34B900EA0048 /* EPUBVPage.h */,
+				E9B0AA5D24FD34B900EA0048 /* EPUBVPage.m */,
+			);
+			name = EPUBLayout;
+			sourceTree = "<group>";
+		};
 		55B3AA4D24FD341500EA0048 /* DOCXReader */ = {
 			isa = PBXGroup;
 			children = (
@@ -678,6 +735,18 @@
 				55B3AA6B24FD3D8E00EA0048 /* RDDOCXView.m */,
 			);
 			name = DOCXReader;
+			sourceTree = "<group>";
+		};
+		E9B0AA4D24FD341500EA0048 /* EPUBReader */ = {
+			isa = PBXGroup;
+			children = (
+				E9B0AA6524FD34E500EA0048 /* EPUBReaderCtrl.storyboard */,
+				E9B0AA6724FD350100EA0048 /* EPUBReaderCtrl.h */,
+				E9B0AA6824FD351500EA0048 /* EPUBReaderCtrl.m */,
+				E9B0AA6D24FD3DB400EA0048 /* RDEPUBView.h */,
+				E9B0AA6B24FD3D8E00EA0048 /* RDEPUBView.m */,
+			);
+			name = EPUBReader;
 			sourceTree = "<group>";
 		};
 		55EE9E3124E57F4600CC99E3 /* PDFPages */ = {
@@ -789,7 +858,9 @@
 			isa = PBXGroup;
 			children = (
 				55B3AA3424FD0A3300EA0048 /* DOCXLayout */,
+				E9B0AA3424FD0A3300EA0048 /* EPUBLayout */,
 				55B3AA4D24FD341500EA0048 /* DOCXReader */,
+				E9B0AA4D24FD341500EA0048 /* EPUBReader */,
 				551F8F2A248F3585006CD51E /* PDFRes */,
 				551F8F40248F35E6006CD51E /* PDFLayout */,
 				551F8F36248F35A9006CD51E /* PDFLib */,
@@ -979,6 +1050,7 @@
 				551F8F81248F3640006CD51E /* PDFNav.storyboard in Resources */,
 				5E4DBDA5249CB70B003DCDDC /* RDFileCollectionViewCell.xib in Resources */,
 				55B3AA6624FD34E500EA0048 /* DOCXReaderCtrl.storyboard in Resources */,
+				E9B0AA6624FD34E500EA0048 /* EPUBReaderCtrl.storyboard in Resources */,
 				551F8FD1248F3669006CD51E /* DlgAnnotPropComm.xib in Resources */,
 				551F8FD2248F3669006CD51E /* DlgAnnotPropIcon.xib in Resources */,
 				5E394917262D54D60078828A /* Images.xcassets in Resources */,
@@ -1020,11 +1092,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				55B3AA6924FD351500EA0048 /* DOCXReaderCtrl.m in Sources */,
+				E9B0AA6924FD351500EA0048 /* EPUBReaderCtrl.m in Sources */,
 				551F8FCD248F3669006CD51E /* DlgAnnotPropMarkup.m in Sources */,
 				55B3AA5F24FD34BA00EA0048 /* DOCXLayoutView.m in Sources */,
+				E9B0AA5F24FD34BA00EA0048 /* EPUBLayoutView.m in Sources */,
 				5EF609D2267B1CE800E2071B /* RDEmbeddedFilesTableViewCell.m in Sources */,
 				550F323C24E659F0001BB786 /* MoreViewController.m in Sources */,
 				55B3AA6C24FD3D8E00EA0048 /* RDDOCXView.m in Sources */,
+				E9B0AA6C24FD3D8E00EA0048 /* RDEPUBView.m in Sources */,
 				551F8FD4248F3669006CD51E /* DlgAnnotPropComm.m in Sources */,
 				5E5EED3D24AE17D4002F046E /* RDTreeViewController.m in Sources */,
 				5E4DBDA9249CBC4C003DCDDC /* RDFileCollectionViewController.m in Sources */,
@@ -1034,9 +1109,11 @@
 				551F8FC0248F3669006CD51E /* MenuVMode.m in Sources */,
 				6CC4FD18163EB31700CCBF0B /* main.m in Sources */,
 				55B3AA3A24FD0AC300EA0048 /* DOCXObjc.m in Sources */,
+				E9B0AA3A24FD0AC300EA0048 /* EPUBObjc.m in Sources */,
 				55EE9E3F24E57FDF00CC99E3 /* PDFPagesCtrl.m in Sources */,
 				551F8FDC248F3669006CD51E /* UIColorBtn.m in Sources */,
 				55B3AA6424FD34BA00EA0048 /* DOCXVPage.m in Sources */,
+				E9B0AA6424FD34BA00EA0048 /* EPUBVPage.m in Sources */,
 				551F8F84248F3640006CD51E /* PDFNavCtrl.m in Sources */,
 				5ED370E524A5E4F300046D6C /* SearchResultViewController.m in Sources */,
 				55EE9E4924E5870100CC99E3 /* PDFPagesView.m in Sources */,
@@ -1044,6 +1121,7 @@
 				551F8FCB248F3669006CD51E /* UILHeadView.m in Sources */,
 				5E5EED3B24AE17D4002F046E /* RDTreeTableViewCell.m in Sources */,
 				55B3AA6024FD34BA00EA0048 /* DOCXThread.m in Sources */,
+				E9B0AA6024FD34BA00EA0048 /* EPUBThread.m in Sources */,
 				551F8FC9248F3669006CD51E /* RDPDFReflowViewController.m in Sources */,
 				551F8F6F248F3615006CD51E /* PDFLayoutView.m in Sources */,
 				551F8F72248F3615006CD51E /* PDFPopupCtrl.m in Sources */,
@@ -1063,10 +1141,12 @@
 				55B3AA7024FD4BAB00EA0048 /* RDToolbar.m in Sources */,
 				A8CE660524B72DB0009BFEDF /* UILElement.m in Sources */,
 				55B3AA5E24FD34BA00EA0048 /* DOCXCache.m in Sources */,
+				E9B0AA5E24FD34BA00EA0048 /* EPUBCache.m in Sources */,
 				5EB68C1E254866D3000C5609 /* UviSignatureView.m in Sources */,
 				551F8F53248F35F8006CD51E /* RDUtils.m in Sources */,
 				5ED329D226787C2D0037CC3D /* RDEmbeddedFilesViewController.m in Sources */,
 				55B3AA6224FD34BA00EA0048 /* DOCXSel.m in Sources */,
+				E9B0AA6224FD34BA00EA0048 /* EPUBSel.m in Sources */,
 				559AC5A1248FA1380099E05E /* RDFormManager.m in Sources */,
 				551F8F57248F35F8006CD51E /* RDVGlobal.m in Sources */,
 				551F8FC1248F3669006CD51E /* DlgAnnotPropIcon.m in Sources */,
@@ -1074,6 +1154,7 @@
 				551F8F39248F35BA006CD51E /* PDFHttpStream.m in Sources */,
 				551F8FDA248F3669006CD51E /* MenuAnnotOp.m in Sources */,
 				55B3AA6124FD34BA00EA0048 /* DOCXVFinder.m in Sources */,
+				E9B0AA6124FD34BA00EA0048 /* EPUBVFinder.m in Sources */,
 				551F8F74248F3615006CD51E /* PDFDialog.m in Sources */,
 				5EE4C44224ACBA920081723F /* RDPopupTextViewController.m in Sources */,
 				551F8F59248F35F8006CD51E /* RDVCache.m in Sources */,
@@ -1091,6 +1172,7 @@
 				551F8F54248F35F8006CD51E /* RDVCanvas.m in Sources */,
 				B6CC4D4716E646E300B82BD3 /* UINavigationController+autoRotate.m in Sources */,
 				55B3AA6324FD34BA00EA0048 /* DOCXLayout.m in Sources */,
+				E9B0AA6324FD34BA00EA0048 /* EPUBLayout.m in Sources */,
 				5E4DBDA4249CB70B003DCDDC /* RDFileCollectionViewCell.m in Sources */,
 				5E3A083A24A3950D004E2725 /* RDAnnotPickerViewController.m in Sources */,
 				551F8F73248F3615006CD51E /* RDPDFView.m in Sources */,

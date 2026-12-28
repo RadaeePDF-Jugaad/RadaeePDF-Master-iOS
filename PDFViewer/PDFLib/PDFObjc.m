@@ -1687,6 +1687,7 @@ extern uint annotStrikeoutColor;
 {
     return PDF_Page_objsGetString(m_page, from, to);
 }
+
 -(int)objsAlignWord:(int)index :(int)dir
 {
     return PDF_Page_objsAlignWord(m_page, index, dir);
@@ -2126,6 +2127,11 @@ extern uint annotStrikeoutColor;
 -(bool)setPageRotate: (int)pageno : (int)degree
 {
 	return PDF_Document_setPageRotate( m_doc, pageno, degree);
+}
+
+-(bool)changePageRect:(int)pageno :(float)dl :(float)dt :(float)dr :(float)db
+{
+	return PDF_Document_changePageRect(m_doc, pageno, dl, dt, dr, db);
 }
 
 -(bool)runJS:(NSString *)js :(id<PDFJSDelegate>)del
